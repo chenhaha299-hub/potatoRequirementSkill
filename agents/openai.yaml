@@ -1,0 +1,6 @@
+interface:
+  display_name: "需求拆解专家"
+  short_description: "把模糊想法变成清晰需求与任务清单"
+  default_prompt: "使用 $potatoRequirementSkill 帮我把想法拆解成清晰的需求和任务清单，先问我关键问题再拆解。"
+policy:
+  allow_implicit_invocation: true
